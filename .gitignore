@@ -1,0 +1,37 @@
+# Datos locales de la app (ajustes con rutas personales, perfil de WebView2 con
+# historial, cookies y caches, iconos generados). Nunca deben subirse.
+HtmlReader-datos/
+settings.json
+
+# Binarios: el .exe se publica como archivo de una Release, no dentro del repo
+*.exe
+*.dll
+*.apk
+*.aab
+
+# Claves de firma y certificados
+*.jks
+*.keystore
+*.pfx
+*.p12
+key.properties
+keystore.properties
+local.properties
+
+# Compilación
+bin/
+obj/
+build/
+.gradle/
+*.user
+
+# Script local de publicación (solo sirve en este PC)
+publicar_github.ps1
+
+# Sistema y editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vs/
+.vscode/
+.idea/
